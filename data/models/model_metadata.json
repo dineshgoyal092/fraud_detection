@@ -1,0 +1,104 @@
+{
+  "train_rows": 72000,
+  "val_rows": 8000,
+  "n_fraud_train": 103,
+  "n_legit_train": 71897,
+  "scale_pos_weight": 698.0291262135922,
+  "best_iteration": 500,
+  "train_time_sec": 4.37,
+  "feature_names": [
+    "amount_log",
+    "amount_zscore",
+    "is_night",
+    "is_weekend",
+    "is_online_atm",
+    "merchant_category_enc",
+    "user_txn_count",
+    "user_amount_mean",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28"
+  ],
+  "top_features": [
+    [
+      "V1",
+      0.3687
+    ],
+    [
+      "V15",
+      0.1167
+    ],
+    [
+      "V2",
+      0.0903
+    ],
+    [
+      "V3",
+      0.0774
+    ],
+    [
+      "V22",
+      0.0396
+    ],
+    [
+      "V10",
+      0.0339
+    ],
+    [
+      "V14",
+      0.0292
+    ],
+    [
+      "V24",
+      0.0282
+    ],
+    [
+      "V16",
+      0.0202
+    ],
+    [
+      "amount_log",
+      0.0191
+    ]
+  ],
+  "xgb_params": {
+    "n_estimators": 500,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 5,
+    "gamma": 1,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0,
+    "eval_metric": "aucpr",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": 0
+  }
+}
